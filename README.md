@@ -14,10 +14,6 @@
 
 # CryptoUtility(V2.0)
 
-Download: link：https://pan.baidu.com/s/1O_t3tCLDltr8XIshB6azHQ  password：sez1 
-
-​			   http://esctech.cn/wp-content/uploads/2020/04/Crypto%20UtilityV2.0.zip
-
 This is a crypto utility which implements various algorithms and protocols.
 
 Add below functions for V2.0
